@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="fonts.css">
+    <title>Login vidrio</title>
+</head>
+<body>
+    <video autoplay muted loop playsinline id="video-fondo">
+        <source src="assets/bg.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+    </video>
+    <main>
+        <div class="log-container">
+            <h1>Inicio</h1>
+            <form>
+                <div class="input-group">
+                    <input type="text" required>
+                    <label>Usuario</label>
+                </div>
+                <div class="input-group">
+                    <input type="password" required>
+                    <label>Contraseña</label>
+                </div>
+                <a href="#" id="a1">¿Olvidó su contraseña?</a>
+                <br>
+                <button type="submit" class="login-btn">Ingresar</button>
+                <div class="reg">
+                    <p>¿No tienes una cuenta?</p>
+                    <a href="#">Regístrate</a>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
